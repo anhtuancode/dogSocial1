@@ -1,0 +1,98 @@
+/* Cài đặt chung css */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.colored-section {
+    background-color: #ff4c68;
+    color: white;
+}
+.white-section{
+    background-color: #fff
+}
+
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -15px;
+    margin-left: -15px;
+}   
+
+.container-fluid{
+    padding: 3% 15%;
+}
+
+.big-heading {
+    font-weight: 400;
+    font-size: 3.5rem;
+    text-align: left;
+    /* Khoảng cách giữa các chữ */
+    letter-spacing: 1.5px;
+}
+
+/* navbar */
+.navbar{
+    padding: 0 0 4.5rem;
+}
+.navbar a{
+    font-weight: bold;
+    font-size: 30px;
+}
+.ml-auto{
+    margin-left: auto;
+}
+
+/* title */
+.title-image {
+    width: 200px;
+    /* Hình ảnh nghiêng sang 25 độ*/
+    transform: rotate(25deg);
+    position: absolute;
+    right: 30%;
+}
+
+/* features */
+#features{
+    position: relative;
+    /* Ưu tiên section này lên trên để chồng lên section khác */
+    z-index: 1;
+}
+.feature-box {
+    padding: 5%;
+}
+.feature-box i {
+    color: #ef8172;
+    font-size: 60px;
+}
+.feature-box h3 {
+    font-size: 1.5rem;
+}
+.feature-box p {
+    color: #8f8f8f;
+    font-family: sans-serif;
+    font-weight: lighter;
+}
+
+
+/* Testimonial */
+.carousel-item{
+    text-align: center;
+}
+.carousel-item h2 {
+    font-size: 3rem;
+    line-height: 1.5;
+}
+.carousel-item img {
+    width: 10%;
+    border-radius: 50%;
+    margin: 20px;
+}
+
+
+/* Press */
+#press{
+    padding-bottom: 3%;
+    text-align: center;
+}
